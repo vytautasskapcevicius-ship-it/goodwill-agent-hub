@@ -193,7 +193,8 @@ body.showboth .panel.active{margin-bottom:16px}
     var h1=ct?ct.offsetHeight:44;
     var h01=h0+h1;
     rs.setProperty('--h01', h01+'px');
-    var r1=document.querySelector('.matrix thead tr:first-child th.grp');
+    // measure the visible table: a hidden one has height 0, and the term labels then disappear behind the $ row
+    var r1=document.querySelector('.panel.active .matrix thead tr:first-child th.grp');
     var hr1=r1?r1.offsetHeight:28;
     rs.setProperty('--h012', (h01+hr1)+'px');
   }
